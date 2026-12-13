@@ -20,6 +20,7 @@
     "env:init": "node -e \"const fs=require('fs');if(!fs.existsSync('.env')){fs.copyFileSync('.env.example','.env');console.log('Created .env from .env.example')}\""
   },
   "dependencies": {
+    "better-auth": "^1.7.30",
     "next": "16.5.1",
     "pg": "^8.23.1",
     "react": "19.3.1",
